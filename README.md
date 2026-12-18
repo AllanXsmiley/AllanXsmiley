@@ -6,7 +6,6 @@ Software developer based in Uganda focused on **Python backend engineering**, **
 
 ### 🔧 What I'm Building
 - **[Watertron](https://github.com/AllanXsmiley/watertron)** — A modular water-usage tracker, anomaly detection engine, and AI advisor built with FastAPI, Pydantic v2, and pandas. Supports **Domestic** and **Farm** modes without requiring dedicated IoT hardware upfront.
-- **Agentic Cinema** — Hackathon project exploring AI-driven media workflows ([Devpost](https://devpost.com/AllanXsmiley)).
 - **AI Email Triage (In Progress)** — Collaborative open-source project focused on automated email prioritization.
 
 ---
